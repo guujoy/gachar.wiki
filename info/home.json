@@ -1,0 +1,57 @@
+[
+  {
+    "name": "Last Update",
+    "key": "Last_Update",
+    "dir": "home"
+  },
+  {
+    "name": "Editor`s Recommend",
+    "key": "Editor_Recommend",
+    "dir": "home"
+  },
+  {
+    "name": "Most used",
+    "key": "Most_Use",
+    "dir": "home"
+  },
+  {
+    "name": "Hot Favourite",
+    "key": "Hot_Favourite",
+    "dir": "home"
+  },
+  {
+    "name": "Bodacious",
+    "key": "Bodacious",
+    "dir": "category"
+  },
+  {
+    "name": "Recent",
+    "key": "Recent",
+    "dir": "category"
+  },
+  {
+    "name": "Popular",
+    "key": "Popular",
+    "dir": "category"
+  },
+  {
+    "name": "Featured",
+    "key": "Featured",
+    "dir": "category"
+  },
+  {
+    "name": "Splendid",
+    "key": "Splendid",
+    "dir": "category"
+  },
+  {
+    "name": "Dazzle",
+    "key": "Dazzle",
+    "dir": "category"
+  },
+  {
+    "name": "Budgeree",
+    "key": "Budgeree",
+    "dir": "category"
+  }
+]

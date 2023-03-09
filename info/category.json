@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Bodacious",
+    "key": "Bodacious",
+    "dir": "category"
+  },
+  {
+    "name": "Recent",
+    "key": "Recent",
+    "dir": "category"
+  },
+  {
+    "name": "Popular",
+    "key": "Popular",
+    "dir": "category"
+  },
+  {
+    "name": "Featured",
+    "key": "Featured",
+    "dir": "category"
+  },
+  {
+    "name": "Splendid",
+    "key": "Splendid",
+    "dir": "category"
+  },
+  {
+    "name": "Dazzle",
+    "key": "Dazzle",
+    "dir": "category"
+  },
+  {
+    "name": "Budgeree",
+    "key": "Budgeree",
+    "dir": "category"
+  }
+]
