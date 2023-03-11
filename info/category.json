@@ -5,9 +5,19 @@
     "dir": "category"
   },
   {
+    "name": "Role Editor",
+    "key": "Role_Editor_Part_1",
+    "dir": "role"
+  },
+  {
     "name": "Recent",
     "key": "Recent",
     "dir": "category"
+  },
+  {
+    "name": "Role Editor Part2",
+    "key": "Role_Editor_Part_2",
+    "dir": "role"
   },
   {
     "name": "Popular",
@@ -15,14 +25,29 @@
     "dir": "category"
   },
   {
+    "name": "Role Part1",
+    "key": "Role_Part_1",
+    "dir": "role"
+  },
+  {
     "name": "Featured",
     "key": "Featured",
     "dir": "category"
   },
   {
+    "name": "Role Part2",
+    "key": "Role_Part_2",
+    "dir": "role"
+  },
+  {
     "name": "Splendid",
     "key": "Splendid",
     "dir": "category"
+  },
+  {
+    "name": "Role Part3",
+    "key": "Role_Part_3",
+    "dir": "role"
   },
   {
     "name": "Dazzle",
