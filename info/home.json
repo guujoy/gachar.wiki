@@ -10,14 +10,34 @@
     "dir": "home"
   },
   {
+    "name": "Role Editor",
+    "key": "Role_Editor_Part_1",
+    "dir": "role"
+  },
+  {
     "name": "Most used",
     "key": "Most_Use",
     "dir": "home"
   },
   {
+    "name": "Role Editor Part2",
+    "key": "Role_Editor_Part_2",
+    "dir": "role"
+  },
+  {
+    "name": "Role Part1",
+    "key": "Role_Part_1",
+    "dir": "role"
+  },
+  {
     "name": "Hot Favourite",
     "key": "Hot_Favourite",
     "dir": "home"
+  },
+  {
+    "name": "Role Part2",
+    "key": "Role_Part_2",
+    "dir": "role"
   },
   {
     "name": "Bodacious",
@@ -28,6 +48,11 @@
     "name": "Recent",
     "key": "Recent",
     "dir": "category"
+  },
+  {
+    "name": "Role Part3",
+    "key": "Role_Part_3",
+    "dir": "role"
   },
   {
     "name": "Popular",
